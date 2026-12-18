@@ -10,12 +10,12 @@ LSPosed 模块：在欢太健康（`com.heytap.health`）进程内 hook 步数�
 
 | 版本 | 文件 | 说明 |
 |---|---|---|
-| **3.8.12**（最新） | [ColorOS步数-3.8.12.apk](./ColorOS步数-3.8.12.apk) | versionCode 3812，约 373KB：保持看门狗 + 定时唤起误判修复 + 日志降频 / 不截断可全导出 |
+| **3.8.13**（最新） | [ColorOS步数-3.8.13.apk](./ColorOS步数-3.8.13.apk) | versionCode 3813，约 377KB：后台自动下载 + root 静默安装，不再跳转下载页 |
 
 也可直接下载链接：
-`https://github.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-3.8.12.apk`
+`https://github.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-3.8.13.apk`
 
-> 模块内已支持自动检查更新：打开模块会静默检测，作者页可手动检查并查看详情。
+> 模块内已支持**自动更新**：打开模块静默检测到新版本后会后台下载并 root 静默安装，无需跳转下载页；作者页也可手动检查。安装失败时保留手动下载兜底。
 
 ## 使用前提
 
