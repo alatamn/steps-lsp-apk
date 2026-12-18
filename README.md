@@ -8,10 +8,12 @@ LSPosed 模块：在欢太健康（`com.heytap.health`）进程内 hook 步数�
 
 | 版本 | 文件 | 说明 |
 |---|---|---|
-| **3.8.10**（最新） | [一加步数-3.8.10.apk](./一加步数-3.8.10.apk) | versionCode 3810，约 369KB |
+| **3.8.11**（最新） | [一加步数-3.8.11.apk](./一加步数-3.8.11.apk) | versionCode 3811，约 373KB，新增「检查更新」 |
 
 也可直接下载链接：
-`https://github.com/alatamn/steps-lsp-apk/raw/main/一加步数-3.8.10.apk`
+`https://github.com/alatamn/steps-lsp-apk/raw/main/一加步数-3.8.11.apk`
+
+> 模块内已支持自动检查更新：打开模块会静默检测，作者页可手动检查并查看详情。
 
 ## 使用前提
 
