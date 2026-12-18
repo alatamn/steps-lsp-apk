@@ -22,7 +22,7 @@ echo "build.sh=$VER  Manifest=$MV  Hook.VER=$HV"
 
 echo "=== 2. 编译 ==="
 ( cd "$SRCDIR" && bash build.sh )
-NEWAPK=$(ls "$SRCDIR/out/"一加步数-*.apk 2>/dev/null | head -1)
+NEWAPK=$(ls "$SRCDIR/out/"ColorOS步数-*.apk 2>/dev/null | head -1)
 [ -n "$NEWAPK" ] || { echo "✗ 未找到编译产物 APK"; exit 1; }
 echo "最新 APK: $NEWAPK"
 
@@ -42,8 +42,8 @@ python3 - "$PUB/README.md" "$VER" <<'PY'
 import sys, re
 p, v = sys.argv[1], sys.argv[2]
 s = open(p, encoding='utf-8').read()
-s = re.sub(r'\| \*\*[\d.]+\*\*（最新） \|.*', f'| **{v}**（最新） | [一加步数-{v}.apk](./一加步数-{v}.apk) | versionCode，约 369KB |', s)
-s = re.sub(r'https://github\.com/alatamn/steps-lsp-apk/raw/main/一加步数-[\d.]+\.apk', f'https://github.com/alatamn/steps-lsp-apk/raw/main/一加步数-{v}.apk', s)
+s = re.sub(r'\| \*\*[\d.]+\*\*（最新） \|.*', f'| **{v}**（最新） | [ColorOS步数-{v}.apk](./ColorOS步数-{v}.apk) | versionCode，约 369KB |', s)
+s = re.sub(r'https://github\.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-[\d.]+\.apk', f'https://github.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-{v}.apk', s)
 open(p, 'w', encoding='utf-8').write(s)
 PY
 cd "$PUB"

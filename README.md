@@ -1,6 +1,8 @@
-# 一加步数 · APK 下载
+# ColorOS步数 · APK 下载
 
 LSPosed 模块：在欢太健康（`com.heytap.health`）进程内 hook 步数出口，使健康 App / QQ / 微信 / 系统健康平台步数同步变化。
+
+> 原名"一加步数"，自 3.8.11 起更名为"ColorOS步数"；包名 `com.ala.stepslsp` 与签名不变，可直接覆盖安装。
 
 > 本仓库**仅提供 APK 下载**，不含源码与签名密钥。仓库始终只保留最新版本，旧版本发布后即移除。
 
@@ -8,10 +10,10 @@ LSPosed 模块：在欢太健康（`com.heytap.health`）进程内 hook 步数�
 
 | 版本 | 文件 | 说明 |
 |---|---|---|
-| **3.8.11**（最新） | [一加步数-3.8.11.apk](./一加步数-3.8.11.apk) | versionCode 3811，约 373KB，新增「检查更新」 |
+| **3.8.11**（最新） | [ColorOS步数-3.8.11.apk](./ColorOS步数-3.8.11.apk) | versionCode 3811，约 373KB，更名 + 新增「检查更新」 |
 
 也可直接下载链接：
-`https://github.com/alatamn/steps-lsp-apk/raw/main/一加步数-3.8.11.apk`
+`https://github.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-3.8.11.apk`
 
 > 模块内已支持自动检查更新：打开模块会静默检测，作者页可手动检查并查看详情。
 
