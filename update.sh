@@ -38,11 +38,14 @@ echo "=== 4. 公开仓库：删旧 APK，仅留最新（删旧留新）==="
 rm -f "$PUB"/*.apk
 cp -f "$NEWAPK" "$PUB/"
 # 更新 README 中的版本表格行与直链
-python3 - "$PUB/README.md" "$VER" <<'PY'
-import sys, re
-p, v = sys.argv[1], sys.argv[2]
+python3 - "$PUB/README.md" "$VER" "$NEWAPK" <<'PY'
+import sys, os, re
+p, v, apk = sys.argv[1], sys.argv[2], sys.argv[3]
+a, b, c = (v.split('.') + ['0','0'])[:3]
+code = int(a) * 1000 + int(b) * 100 + int(c)
+kb = os.path.getsize(apk) / 1024.0
 s = open(p, encoding='utf-8').read()
-s = re.sub(r'\| \*\*[\d.]+\*\*（最新） \|.*', f'| **{v}**（最新） | [ColorOS步数-{v}.apk](./ColorOS步数-{v}.apk) | versionCode，约 369KB |', s)
+s = re.sub(r'\| \*\*[\d.]+\*\*（最新） \|.*', f'| **{v}**（最新） | [ColorOS步数-{v}.apk](./ColorOS步数-{v}.apk) | versionCode {code}，约 {kb:.0f}KB |', s)
 s = re.sub(r'https://github\.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-[\d.]+\.apk', f'https://github.com/alatamn/steps-lsp-apk/raw/main/ColorOS步数-{v}.apk', s)
 open(p, 'w', encoding='utf-8').write(s)
 PY
